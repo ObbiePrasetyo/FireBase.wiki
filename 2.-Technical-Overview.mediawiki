@@ -1,5 +1,6 @@
 1. Target System Requirements
-Platform/OS: Android yang mendukung Firebase API RAM: -
+Platform/OS: Android 4.1 API Level 16
+Firebase API RAM: 512Mb
 
 2. Tools Used
 {| class="wikitable"
@@ -7,13 +8,21 @@ Platform/OS: Android yang mendukung Firebase API RAM: -
 !Tools	
 !Use
 |-
-|Prog	
+|Programming	       
 |Java SDK 
 |jdk_v1.8.0 and jre_v1.8.0
 |-
-|Prog	
+|Programming	       
 |Unity	
 |Ver 2018.3.3f
+|-
+|Programming	       
+|Unity Setup Android Support
+|Ver 2018.3.3f1
+|-
+|Programming
+|Firebase Analiytics &Storage
+|Dotnet4 v8.3.0
 |}
 
 3. Engines & Middleware
