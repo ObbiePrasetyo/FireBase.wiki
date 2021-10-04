@@ -1,0 +1,47 @@
+1. Target System Requirements
+Platform/OS: Android yang mendukung Firebase API RAM: -
+
+2. Tools Used
+{| class="wikitable"
+!Users	
+!Tools	
+!Use
+|-
+|Prog	
+|Java SDK 
+|jdk_v1.8.0 and jre_v1.8.0
+|-
+|Prog	
+|Unity	
+|Ver 2018.3.3f
+|}
+
+3. Engines & Middleware
+Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game pun akan menggunakan fitur Physics2D dari Unity untuk mempermudah pengerjaan.
+
+4. File Format
+{| class="wikitable"
+!Assets	
+!Format	
+!Use
+|-
+|Sprites	
+|.png 
+|Image used in game
+|-
+|Scripts	
+|.cs
+|Game script
+|}
+
+5. Technical Code
+{| class="wikitable"
+!Title	
+!Description
+|-
+|Platform
+|Android Mobile
+|-
+|Programming language:		
+|C#
+|}
