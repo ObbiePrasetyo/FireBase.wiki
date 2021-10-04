@@ -1,4 +1,3 @@
-Welcome to the Incremental Game FireBase wiki!
 Tujuan wiki ini adalah untuk dokumentasi projek Incremental Game dengan fitur Firebase yang terdapat dalam repository Github ini.
 
 Content version history
