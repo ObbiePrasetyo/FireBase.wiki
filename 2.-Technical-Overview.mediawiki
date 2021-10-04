@@ -62,9 +62,10 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game 
 |-
 |Platform
 |Android Mobile
-|OS Version :
 |-
 |Programming language:		
 |C#
+|-
+|OS Version :
 |Android 4.1 API Level 16
 |}
