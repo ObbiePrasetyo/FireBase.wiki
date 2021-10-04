@@ -31,8 +31,8 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game 
 4. File Format
 {| class="wikitable"
 !Assets	
-!Format	
-!Use
+!Extension	        
+!Description
 |-
 |Sprites	
 |.png 
@@ -41,6 +41,18 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game 
 |Scripts	
 |.cs
 |Game script
+|-
+|SFX	           
+|.mp3/.ogg
+|Sound in game
+|-
+|SDK
+|.json
+|Google services/Implementation game into firebase
+|-
+|Build	   
+|.apk
+|StandAlone Application Android
 |}
 
 5. Technical Code
@@ -50,7 +62,9 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game 
 |-
 |Platform
 |Android Mobile
+|OS Version :
 |-
 |Programming language:		
 |C#
+|Android 4.1 API Level 16
 |}
