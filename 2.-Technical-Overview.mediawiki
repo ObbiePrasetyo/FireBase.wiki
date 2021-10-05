@@ -26,7 +26,7 @@ Firebase API RAM: 512Mb
 |}
 
 3. Engines & Middleware
-Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game pun akan menggunakan fitur Physics2D dari Unity untuk mempermudah pengerjaan.
+Game ini akan dibuat menggunakan game engine Unity dengan workspace 2D. Sehingga semua UI dan gameobject yang ada berasal dari Unity dan dikembangkan.
 
 4. File Format
 {| class="wikitable"
