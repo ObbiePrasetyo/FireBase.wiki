@@ -1,6 +1,0 @@
-4.1. Class Diagram
-Class diagram yang akan digunakan dalam game Incremental ini adalah sebagai berikut:
-https://drive.google.com/file/d/1FINf7ukfktZwh9fZQaCeNjjq8DnXlRo-/view?usp=sharing
-4.2 Activity Diagram
-Activity diagram untuk menggambarkan flow dari game Incremental ini adalah sebagai berikut:
-https://drive.google.com/file/d/1UqwaoP6sLILKKJEibnc3O6BupGQpTwlB/view?usp=sharing
