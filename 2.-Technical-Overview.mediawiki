@@ -18,7 +18,7 @@ Firebase API RAM: 512Mb
 |-
 |Programming	       
 |Visual Studio Code
-|Ver Ver 1.60.0
+|Ver 1.60.0
 |-
 |Programming
 |Firebase Analiytics &Storage
