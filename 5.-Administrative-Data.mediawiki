@@ -1,0 +1,23 @@
+5.1 Firebase
+{| class="wikitable"
+!Item
+!Value
+|-
+|Email used
+|obipras@gmail.com
+|-
+|Password
+|********
+|-
+|Project Name
+|DILo-FireBase
+|-
+|Project number
+|1006669823019
+|-
+|Project id	
+|dilo-firebase-4b27f
+|-
+|Package name
+|com.dilo.gameincremental
+|}
