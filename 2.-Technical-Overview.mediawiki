@@ -17,8 +17,8 @@ Firebase API RAM: 512Mb
 |Ver 2018.3.3f
 |-
 |Programming	       
-|Unity Setup Android Support
-|Ver 2018.3.3f1
+|Visual Studio Code
+|Ver Ver 1.60.0
 |-
 |Programming
 |Firebase Analiytics &Storage
