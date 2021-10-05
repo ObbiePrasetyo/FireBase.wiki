@@ -7,7 +7,7 @@
 |obipras@gmail.com
 |-
 |Password
-|********
+|
 |-
 |Project Name
 |DILo-FireBase
