@@ -20,4 +20,7 @@
 |-
 |Package name
 |com.dilo.gameincremental
+|-
+|Storage Bucket
+|dilo-firebase-4b27f.appspot.com
 |}
